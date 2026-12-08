@@ -1,6 +1,6 @@
 Hi , I'm Nithin G J
 
-- Co-founder of **[DeepFish AI LLP](https://www.deepfish-ai.com/)**, a DPIIT-recognized Startup India startup.
+- Former Co-founder of **[DeepFish AI LLP](https://www.deepfish-ai.com/)**, a DPIIT-recognized Startup India startup.
 - Final-year **Artificial Intelligence & Machine Learning** student from India.
 - I Enjoy building AI products that solve real-world problems.
 ## 🌐 Portfolio
